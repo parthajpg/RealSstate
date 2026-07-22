@@ -1,0 +1,6 @@
+{
+  "name": "Haven Real Estate",
+  "description": "Production-grade Real Estate Android application inspired by Zillow, Realtor.com, and Redfin. Features interactive map search, smart filters, property detail views, mortgage calculator, agent booking, and saved favorites.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

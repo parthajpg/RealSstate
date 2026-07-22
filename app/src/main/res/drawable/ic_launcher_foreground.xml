@@ -1,0 +1,22 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Modern Roof line -->
+    <path
+        android:fillColor="#00D2FF"
+        android:pathData="M54,26 L26,48 L32,53 L54,36 L76,53 L82,48 Z" />
+    <!-- House outline -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M34,51 L34,80 C34,81.1 34.9,82 36,82 L72,82 C73.1,82 74,81.1 74,80 L74,51 L54,35 Z" />
+    <!-- Door / Entrance detail -->
+    <path
+        android:fillColor="#0F766E"
+        android:pathData="M48,64 L60,64 C61.1,64 62,64.9 62,66 L62,82 L46,82 L46,66 C46,64.9 46.9,64 48,64 Z" />
+    <!-- Glowing window detail -->
+    <path
+        android:fillColor="#00D2FF"
+        android:pathData="M42,54 L50,54 L50,60 L42,60 Z M58,54 L66,54 L66,60 L58,60 Z" />
+</vector>
